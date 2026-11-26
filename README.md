@@ -48,7 +48,7 @@ ITM Vocational University, Baroda Raval, Gujarat
 
 - [LinkedIn](https://www.linkedin.com/in/shlok-jaiswal-a0b151309)
 - [GitHub](https://github.com/shlokj2006)
-
+- [Portfolio](https://shlokjaiswal.vercel.app/) 
 ---
 
 ## 📈 Current Focus
